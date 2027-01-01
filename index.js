@@ -17,7 +17,7 @@ app.get('/',(req,res)=>res.send(`
 <body style="font-family:sans-serif;margin:0;background:#fff0f3">
 <h1 style="text-align:center;color:red">❤️ FREE LOVE ❤️</h1>
 <div id="chat" style="padding:10px;height:55vh;overflow:auto"></div>
-<div style="padding:10px">
+<div style="padding:10px"n>
 <input id="name" placeholder="Jina lako" style="width:100%;padding:12px;margin-bottom:8px;box-sizing:border-box">
 <input id="text" placeholder="Andika ujumbe..." style="width:75%;padding:12px;box-sizing:border-box">
 <button onclick="send()" style="width:23%;padding:12px;background:red;color:white;border:0">Tuma</button>
